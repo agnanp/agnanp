@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 32" width="108" height="32" role="img" aria-label="Portfolio apr.my.id">
+  <title>Portfolio — apr.my.id</title>
+  <rect x="0.75" y="0.75" width="106.5" height="30.5" rx="8" fill="#b8210f" stroke="#961a0c" stroke-width="1.5" />
+  <g transform="translate(8.5, 7) scale(0.5625)">
+    <path d="M9.5 23.5L16 8.5L22.5 23.5" fill="none" stroke="#fcfbf7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="16" cy="18.75" r="2.2" fill="#fcfbf7" />
+  </g>
+  <text x="29" y="20.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#fcfbf7" letter-spacing="0.1">apr.my.id</text>
+</svg>
