@@ -40,9 +40,9 @@ I like building software that stays close to real hardware and feels fast to use
       <p>Simple, modern, cross-platform desktop app to help you pray on time.</p>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/agnanp/apr-app">apr-app</a></strong><br />
-      <sub><code>SvelteKit</code></sub>
-      <p>Personal portfolio and production systems showcase live at <a href="https://apr.my.id">apr.my.id</a>.</p>
+      <strong><a href="https://github.com/agnanp/tauri-ai-tools">tauri-ai-tools</a></strong><br />
+      <sub><code>TypeScript</code> <code>Tauri</code></sub>
+      <p>Tauri v2 docs MCP server, static autofixer, CLI, and AI editor plugins.</p>
     </td>
   </tr>
 </table>
@@ -50,7 +50,6 @@ I like building software that stays close to real hardware and feels fast to use
 <details>
   <summary>More tools &amp; experiments</summary>
 
-- [**tauri-ai-tools**](https://github.com/agnanp/tauri-ai-tools) — Tauri v2 docs MCP server, static autofixer, CLI, and AI editor plugins.
 - [**linux-mouse-debounce**](https://github.com/agnanp/linux-mouse-debounce) — Lightweight Linux input-layer mouse debouncer for Wayland and X11.
 - [**evomem-antigravity**](https://github.com/agnanp/evomem-antigravity) — Persistent memory for Antigravity CLI built on evomem with automatic recall hooks.
 
